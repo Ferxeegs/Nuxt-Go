@@ -1,0 +1,45 @@
+# Dependencies & caches (reinstalled in Dockerfile)
+node_modules/
+
+# Nuxt build artifacts (rebuilt in image)
+.nuxt/
+.output/
+.nitro/
+.cache/
+.data/
+dist/
+
+# VCS
+.git
+.github
+.gitattributes
+
+# Secrets (build-time secrets via compose/build-args, not copied files)
+.env
+.env.*
+
+# Docs
+*.md
+LICENSE
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & test output
+*.log
+logs/
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# Docker
+.dockerignore
+
+# Misc
+*.local
+.temp/
+tmp/

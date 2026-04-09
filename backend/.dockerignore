@@ -1,0 +1,32 @@
+# VCS & CI (not needed in image)
+.git
+.github
+.gitattributes
+
+# Docs & meta
+*.md
+LICENSE
+
+# Local env (secrets — use compose env_file at runtime)
+.env
+.env.*
+
+# IDE
+.idea
+.vscode
+
+# Docker (Dockerfile lives here but folder not needed for COPY . .)
+builder/
+.dockerignore
+
+# Go: tests not compiled into binary
+*_test.go
+testdata
+
+# Tooling output
+*.out
+coverage.out
+*.test
+
+# Optional: if you add vendor later and don't want it in context
+# vendor

@@ -1,0 +1,30 @@
+.DS_Store
+.vscode
+.realize.yaml
+.idea
+
+.env
+.env.*
+!.env.example
+
+debug
+go-base
+main
+
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, build with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.out
+coverage.html
+profile.cov
+
+# Vendor (only if you use `go mod vendor` and choose not to commit it)
+# vendor/

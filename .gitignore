@@ -1,0 +1,69 @@
+# --- Secrets & environment (never commit) ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# --- Dependencies ---
+node_modules/
+
+# --- Frontend (Nuxt / Vite) ---
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+frontend/.nitro/
+frontend/.cache/
+frontend/.data/
+
+# --- Go (backend binaries & tooling output) ---
+/backend/main
+/backend/go-base
+/backend/debug
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+coverage.html
+*.coverprofile
+profile.cov
+
+# --- IDE & editors ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Logs & debug ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# --- Test & coverage (root-level tools) ---
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# --- Misc temp ---
+.temp/
+tmp/
+*.tmp
+.cache/
+
+# --- Docker local overrides (optional) ---
+docker-compose.override.yml
+
+# --- Cursor / local tooling (optional) ---
+.cursor/
