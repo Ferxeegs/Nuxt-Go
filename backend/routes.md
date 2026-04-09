@@ -5,7 +5,7 @@ GoBase REST API.
 ## Routes
 
 <details>
-<summary>`/admin/*`</summary>
+<summary>`/api/admin/*`</summary>
 
 - [Recoverer](/vendor/github.com/go-chi/chi/middleware/recoverer.go#L18)
 - [RequestID](/vendor/github.com/go-chi/chi/middleware/request_id.go#L63)
@@ -13,7 +13,7 @@ GoBase REST API.
 - [Timeout.func1](/vendor/github.com/go-chi/chi/middleware/timeout.go#L33)
 - [RequestLogger.func1](/vendor/github.com/go-chi/chi/middleware/logger.go#L36)
 - [SetContentType.func1](/vendor/github.com/go-chi/render/content_type.go#L49)
-- **/admin/***
+- **/api/admin/***
 	- [RequiresRole.func1](/auth/authorizer.go#L11)
 	- **/**
 		- _GET_
@@ -21,7 +21,7 @@ GoBase REST API.
 
 </details>
 <details>
-<summary>`/admin/*/accounts/*`</summary>
+<summary>`/api/admin/*/accounts/*`</summary>
 
 - [Recoverer](/vendor/github.com/go-chi/chi/middleware/recoverer.go#L18)
 - [RequestID](/vendor/github.com/go-chi/chi/middleware/request_id.go#L63)
@@ -29,7 +29,7 @@ GoBase REST API.
 - [Timeout.func1](/vendor/github.com/go-chi/chi/middleware/timeout.go#L33)
 - [RequestLogger.func1](/vendor/github.com/go-chi/chi/middleware/logger.go#L36)
 - [SetContentType.func1](/vendor/github.com/go-chi/render/content_type.go#L49)
-- **/admin/***
+- **/api/admin/***
 	- [RequiresRole.func1](/auth/authorizer.go#L11)
 	- **/accounts/***
 		- **/**
@@ -40,7 +40,7 @@ GoBase REST API.
 
 </details>
 <details>
-<summary>`/admin/*/accounts/*/{accountID}/*`</summary>
+<summary>`/api/admin/*/accounts/*/{accountID}/*`</summary>
 
 - [Recoverer](/vendor/github.com/go-chi/chi/middleware/recoverer.go#L18)
 - [RequestID](/vendor/github.com/go-chi/chi/middleware/request_id.go#L63)
@@ -48,7 +48,7 @@ GoBase REST API.
 - [Timeout.func1](/vendor/github.com/go-chi/chi/middleware/timeout.go#L33)
 - [RequestLogger.func1](/vendor/github.com/go-chi/chi/middleware/logger.go#L36)
 - [SetContentType.func1](/vendor/github.com/go-chi/render/content_type.go#L49)
-- **/admin/***
+- **/api/admin/***
 	- [RequiresRole.func1](/auth/authorizer.go#L11)
 	- **/accounts/***
 		- **/{accountID}/***

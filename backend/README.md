@@ -59,7 +59,7 @@ Outgoing emails containing the login token will be printed to stdout if no valid
 
 ### Example API
 
-The example api follows the patterns from the [chi rest example](https://github.com/go-chi/chi/tree/master/_examples/rest). Besides _/auth_ routes the API provides two main routes for _/api_ and _/admin_ requests, the latter requires to be logged in as administrator by providing the respective JWT in Authorization Header.
+The example api follows the patterns from the [chi rest example](https://github.com/go-chi/chi/tree/master/_examples/rest). Besides _/auth_ routes the API provides _/api_ for application resources and _/api/admin_ for administration (administrator JWT required).
 
 Check [routes.md](routes.md) for a generated overview of the provided API routes.
 

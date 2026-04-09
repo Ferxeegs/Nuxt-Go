@@ -10,6 +10,8 @@
 debug
 go-base
 main
+tmp/
+build-errors.log
 
 # Binaries for programs and plugins
 *.exe

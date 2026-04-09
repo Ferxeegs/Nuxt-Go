@@ -35,8 +35,5 @@ export default defineNuxtConfig({
      serveStatic: true,
    },
  
-   // Dev server handlers
-   devServerHandlers: [],
- 
    compatibilityDate: "2024-09-06",
 });

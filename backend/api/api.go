@@ -71,7 +71,8 @@ func New(enableCORS bool) (*chi.Mux, error) {
 	r.Group(func(r chi.Router) {
 		r.Use(authResource.TokenAuth.Verifier())
 		r.Use(jwt.Authenticator)
-		r.Mount("/admin", adminAPI.Router())
+		// /api/admin harus didaftarkan sebelum /api agar tidak tertangkap sebagai prefix umum.
+		r.Mount("/api/admin", adminAPI.Router())
 		r.Mount("/api", appAPI.Router())
 	})
 
